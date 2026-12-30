@@ -1,0 +1,51 @@
+Nur al-Sadaqa — نور الصدقة
+إعداد وتطوير: بلهاشمي محمد عبد النور
+https://nuralsadaqa.com
+
+This file records what is NOT simply "AGPL code". If anything here
+conflicts with a component's own licence file, that file wins.
+
+CODE
+----
+Application, Android shell and server code in this repository:
+GNU Affero General Public License, version 3 or later
+(AGPL-3.0-or-later). Full text in LICENSE.
+Copyright (C) the Nur al-Sadaqa contributors.
+
+QURAN TEXT
+----------
+Uthmani Quran text from the Tanzil Project (https://tanzil.net),
+used UNALTERED under Creative Commons Attribution 3.0 (CC BY 3.0).
+Attribution: Tanzil Project. Do not edit the text in this repository;
+report suspected errors upstream / via an issue, never patch by hand.
+Every surah display begins with بسم الله الرحمن الرحيم on its own line
+as presentation only; the underlying Tanzil text is untouched.
+
+FONTS
+-----
+Amiri and Noto fonts: SIL Open Font License 1.1 (OFL). The licence
+files shipped with the fonts in the assets are authoritative; keep
+them with any redistribution.
+
+JAVASCRIPT DEPENDENCIES
+-----------------------
+React and ReactDOM: MIT License (Meta Platforms, Inc. and affiliates).
+Vite and @vitejs/plugin-react (build-time only): MIT License.
+Exact versions are pinned in app/package-lock.json.
+
+OWN IMAGES / WALLPAPERS / SHARE CARDS
+-------------------------------------
+Original images created for Nur al-Sadaqa are proposed under
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+(CC BY-NC-SA 4.0): share and adapt with attribution, non-commercially,
+under the same licence. OWNER: confirm this choice before publishing;
+images whose rights are not clear must NOT be published at all (see
+docs/REPRODUCIBLE-BUILD.md — assets manifest). Third-party images, if
+any remain, keep their own rights and must be listed here or removed.
+
+NAME AND LOGO
+-------------
+The name "Nur al-Sadaqa / نور الصدقة", the logo/app icon and the
+nuralsadaqa.com identity are NOT licensed under AGPL or CC. Forks are
+welcome under the code licence, but must use a different name and icon
+and must not imply endorsement or impersonate the official app/site.

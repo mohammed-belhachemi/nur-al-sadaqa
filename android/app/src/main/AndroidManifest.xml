@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Nur al-Sadaqa v17.6.0 (versionCode 170600 > v17.5.0's 170500, same signing
+     cert => in-place update; see docs/RELEASE-SIGNING.md before changing
+     the signing cert). build-apk.sh also passes version code/name;
+     keep both in sync. Permissions rationale: docs/ANDROID-SHELL.md -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.nuralsadaqa.app"
+    android:versionCode="170600"
+    android:versionName="17.6.0">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <!-- Prayer-time / Qibla location (runtime, opt-in only).
+         v17.6: COARSE only — city-level is enough, ACCESS_FINE_LOCATION
+         removed. JS rounds/snaps to the nearest city before storing. -->
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <!-- Prayer reminders (runtime on Android 13+) -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <!-- Exact prayer alarms (settings-screen grant on Android 12+; Play declaration required) -->
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>
+    <!-- v17 removed: READ_MEDIA_IMAGES / READ_MEDIA_VISUAL_USER_SELECTED
+         (system photo picker needs no permission; app never reads gallery),
+         RECORD_AUDIO (no recording/getUserMedia feature ships),
+         WAKE_LOCK (unused; RTC_WAKEUP alarms don't need it). -->
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.SET_WALLPAPER"/>
+    <!-- v17.6: WRITE_EXTERNAL_STORAGE removed. Android 10+ saves via
+         MediaStore (no permission); Android 9 and below fall back to
+         the app-specific external Pictures/Downloads folders (also no
+         permission — files are visible in the Files app, not the
+         gallery; see MainActivity.saveToGallery). -->
+    <uses-feature android:name="android.hardware.location" android:required="false"/>
+    <!-- No GPS feature declared: coarse (network/city) location only. -->
+    <application android:label="نور الصدقة" android:icon="@mipmap/ic_launcher"
+        android:theme="@style/AppTheme"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:supportsRtl="true" android:usesCleartextTraffic="false"
+        android:networkSecurityConfig="@xml/network_security_config">
+        <!-- Launcher only. No VIEW/BROWSABLE deep links: no external surface
+             into the WebView/bridge. Notification tap uses explicit intent. -->
+        <activity android:name=".MainActivity" android:exported="true"
+            android:configChanges="orientation|screenSize|keyboardHidden|locale|layoutDirection|smallestScreenSize|screenLayout" android:hardwareAccelerated="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <receiver android:name=".PrayerReceiver" android:exported="false"/>
+        <!-- BOOT_COMPLETED is a protected broadcast (system-only sender),
+             so exported=true here is required and safe. -->
+        <receiver android:name=".BootReceiver" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

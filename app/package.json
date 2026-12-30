@@ -1,0 +1,22 @@
+{
+  "name": "nuralsadaqa-v17",
+  "version": "17.6.0",
+  "private": true,
+  "type": "module",
+  "description": "Nur al-Sadaqa v17 — full Quran offline (Tanzil), account + progress sync, native share/save, prayer notifications.",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "npm run build:app && npm run build:landing",
+    "build:app": "BUILD_TARGET=app vite build && node fix-dist.mjs app",
+    "build:landing": "BUILD_TARGET=landing vite build && node fix-dist.mjs landing",
+    "test": "node test.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.0"
+  }
+}
