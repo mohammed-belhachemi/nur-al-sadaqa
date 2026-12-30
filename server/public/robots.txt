@@ -1,0 +1,9 @@
+# Nur al-Sadaqa — nuralsadaqa.com
+# Public site + static keyword pages are crawlable.
+# API endpoints are not for search engines. (Admin relies on auth +
+# X-Robots-Tag noindex, and is deliberately not named here.)
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://nuralsadaqa.com/sitemap.xml

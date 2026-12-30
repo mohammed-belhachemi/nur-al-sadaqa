@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سياسة الخصوصية — نور الصدقة</title>
+<meta name="description" content="سياسة خصوصية نور الصدقة: يعمل دون حساب، لا إعلانات، لا تتبّع، لا بيع للبيانات.">
+<style>
+body{font-family:system-ui,"Segoe UI",Tahoma,sans-serif;background:#0b1f1a;color:#f3ead8;margin:0;padding:24px;line-height:1.9}
+main{max-width:760px;margin:0 auto}h1{color:#c9a86a;font-size:30px}h2{color:#c9a86a;font-size:21px;margin-top:28px}
+a{color:#e8cf9a}.meta{color:#b9ac8f;font-size:14px}section[dir=ltr]{text-align:left}
+</style>
+</head>
+<body><main>
+<h1>سياسة الخصوصية — نور الصدقة</h1>
+<p class="meta">آخر تحديث: 31 ديسمبر 2026 · الإصدار 17.6</p>
+<p>نور الصدقة تطبيق قرآن وصلاة وأذكار، مجاني دائماً، بلا إعلانات وبلا اشتراكات. هذه الصفحة تشرح بصدق ما يُحفظ وما لا يُحفظ.</p>
+<h2>يعمل كاملاً دون حساب (وضع الضيف)</h2>
+<p>لا تحتاج إلى أي حساب لاستعمال التطبيق كاملاً: القرآن والصلاة والأذكار وكل الأقسام تعمل كضيف، وتقدمك يُحفظ على جهازك فقط ولا يُرسل إلى خادمنا. الحساب المجاني اختياري تماماً، وفائدته الوحيدة مزامنة تقدمك ليرجع إليك على أجهزتك.</p>
+<h2>ما لا نفعله</h2>
+<ul>
+<li>لا إعلانات، ولا أدوات تتبّع أو تحليلات من طرف ثالث (لا Firebase ولا Google Analytics ولا ما يشبههما)، ولا بيع أو تأجير للبيانات.</li>
+<li>لا عدّ لحضور الأجهزة ولا «نبضات» تتبّع: أُزيلت نهائياً في الإصدار 17.6. الأرقام العلنية مجمّعة فقط (مجموع التحميلات والحسابات).</li>
+<li>لا نجمع أي تبرعات حالياً، ولا توجد أي وسيلة دفع داخل التطبيق.</li>
+<li>لا ميكروفون ولا كاميرا ولا جهات اتصال: التطبيق لا يطلب هذه الأذونات أصلاً، وتنبيه الصلاة منبّه محلي على هاتفك.</li>
+</ul>
+<h2>ما يُحفظ إن أنشأت حساباً اختيارياً</h2>
+<p>يُحفظ على خادمنا: بريدك الإلكتروني، واسمك إن كتبته (اختياري)، وكلمة مرورك بصيغة مشفّرة لا يمكن قراءتها (Argon2id)، وتقدمك المُزامَن (علامات القرآن، الأذكار، الحفظ، البطاقات المحفوظة، إعدادات المظهر والخط والتنبيهات، ومدينتك المختارة بإحداثيات تقريبية على مستوى المدينة فقط — انظر «الموقع») حتى يرجع إليك على أي جهاز. تقدمك يبقى أيضاً على جهازك. عند تسجيل الدخول أول مرة يُدمج تقدمك المحلي كضيف مع حسابك ولا يُمحى.</p>
+<h2>الموقع: تقريبي على مستوى المدينة فقط</h2>
+<p>مواقيت الصلاة والقبلة تُحسب على جهازك. إذن الموقع اختياري (تقريبي فقط، لا موقع دقيق) ويُطلب فقط إن اخترت «موقعي الحالي»، وعندها يختار التطبيق أقرب مدينة معروفة ويستعمل إحداثيات تلك المدينة المقرّبة إلى منزلتين عشريتين (نحو كيلومتر) — إحداثيات GPS الدقيقة لا تُحفظ على جهازك ولا تُرسل إلى الخادم أبداً، والخادم نفسه يقرّب أي إحداثيات تصله من نسخ قديمة. إن سجّلت دخولك تُزامَن مدينتك المختارة بهذه الإحداثيات التقريبية فقط. إن فتحت خرائط خارجية من قسم المساجد، تنطبق سياسة خدمة الخرائط تلك، ويُرسل إليها اسم مدينتك أو إحداثياتها التقريبية فقط.</p>
+<h2>بيانات أمنية تقنية (بصمات مشفّرة، لا عناوين خام)</h2>
+<p>لحماية الحسابات من التخمين وإساءة الاستعمال، يحفظ خادمنا بصمات مشفّرة (SHA-256 بمفتاح سري) لعنوان IP — نسمّيها ip_hash — مع رموز الجلسات ومحاولات تسجيل الدخول وسجلّ تدقيق الإدارة، دون حفظ عنوان IP الخام في قاعدة بيانات التطبيق. بصمة اسم المستخدم في محاولات الدخول مشفّرة أيضاً. جلسة المتصفح ملف تعريف ارتباط آمن (HttpOnly)؛ وفي تطبيق أندرويد يُحفظ رمز دخول على جهازك (في تخزين التطبيق المحلي) صالح 30 يوماً ويُجدَّد عند الاستعمال، ويُلغى عند تسجيل الخروج أو حذف الحساب أو تغيير كلمة المرور. لا توجد أي ملفات تعريف ارتباط للتتبّع أو الإعلانات.</p>
+<h2>سجلّات خادم الاستضافة (STRATO)</h2>
+<p>الموقع والخادم مستضافان لدى STRATO في ألمانيا، ما يعني أن بيانات حسابك تُخزَّن خارج الجزائر. كما هو معتاد لدى أي مستضيف، تحتفظ STRATO بسجلّات وصول لخادم الويب (عنوان IP ونوع المتصفح ووقت الطلب) خارج كود تطبيقنا وسيطرتنا المباشرة؛ مدة احتفاظ STRATO بها تخضع لسياستها ولا نتحكم فيها.</p>
+<h2>مدة الاحتفاظ والحذف التلقائي</h2>
+<ul>
+<li>حسابك وتقدمك المُزامَن: حتى تحذف حسابك بنفسك.</li>
+<li>رموز الدخول والتحقق والاستعادة: تنتهي صلاحيتها (30 يوماً للدخول، 24 ساعة للتحقق، ساعة للاستعادة) وتُحذف بعد انتهائها بنحو 7 أيام.</li>
+<li>بصمات محاولات تسجيل الدخول: تُحذف بعد 90 يوماً. سجلّ تدقيق الإدارة: يُحذف بعد 365 يوماً.</li>
+<li>تقدمك على جهازك كضيف أو مسجّلاً: يبقى حتى تحذف التطبيق أو بياناته من هاتفك.</li>
+</ul>
+<h2>حذف حسابك وبياناتك</h2>
+<p>تقدر تحذف حسابك نهائياً في أي وقت من داخل التطبيق أو نسخة المتصفح: «حسابي» ← «حذف حسابي نهائياً» مع تأكيد كلمة المرور. عند الحذف يُمحى بريدك واسمك وتقدمك المُزامَن ورموز دخولك من الخادم، ولا يمكن التراجع. التفاصيل في <a href="delete-account.html">صفحة حذف الحساب</a>.</p>
+<h2>التواصل</h2>
+<p>لأي سؤال عن الخصوصية: <a href="https://t.me/nuralsadaqa" dir="ltr">@nuralsadaqa</a> على تيليغرام.</p>
+<section dir="ltr" lang="en">
+<h2>Privacy policy (English)</h2>
+<p><b>Guest mode:</b> Nur al-Sadaqa works fully without an account — Quran, prayer, adhkar and every section; your progress stays on your device and is not sent to our server. A free account is optional and only syncs your progress across devices; guest progress is merged, never wiped, when you sign in.</p>
+<p><b>What we never do:</b> no ads, no third-party tracking or analytics SDKs, no sale of data, no device-presence counting or heartbeat (removed in 17.6; public numbers are aggregate download/account totals only), no donations or payments, and no microphone/camera/contacts permissions — the prayer alert is a local alarm on your phone.</p>
+<p><b>If you create an optional account</b> we store your email, optional display name, a one-way Argon2id password hash, and your synced progress (bookmarks, adhkar, memorization, saved cards, settings, and your chosen city with city-level approximate coordinates only). Progress also stays on your device.</p>
+<p><b>Location:</b> prayer times and Qibla are computed on-device. Location permission is optional and approximate-only, requested only if you tap “my current location”; the app then snaps to the nearest known city and uses that city's coordinates rounded to 2 decimals (~1 km). Exact GPS coordinates are never stored on your device or sent to the server, and the server rounds anything an old version sends. If you are signed in, only that approximate chosen city syncs. Opening external maps sends that service your city name or its approximate coordinates, under its own policy.</p>
+<p><b>Technical security data:</b> to resist password guessing we store keyed SHA-256 hashes of IP addresses (“ip_hash”, never the raw IP in the app database) with session tokens, login attempts (username hashed too) and the admin audit log. The web session is a secure HttpOnly cookie; the Android app keeps a sign-in token in on-device app storage, valid 30 days and refreshed on use, revoked on logout, account deletion or password reset. There are no tracking or advertising cookies.</p>
+<p><b>Hosting:</b> STRATO in Germany, so account data is stored outside Algeria. As with any host, STRATO keeps web-server access logs (IP address, browser type, request time) outside our app code and direct control; their retention is governed by STRATO's policy.</p>
+<p><b>Retention:</b> account and synced progress until you delete your account; tokens expire (30 days sign-in, 24 hours verification, 1 hour reset) and are deleted about 7 days after expiry; login-attempt hashes are deleted after 90 days; the admin audit log after 365 days; on-device progress until you delete the app or its data.</p>
+<p><b>Deletion:</b> permanently delete your account anytime in the app or web version under “My account” (password confirmation); email, name, synced progress and tokens are erased from the server. See the <a href="delete-account.html">account deletion page</a>. Contact: <a href="https://t.me/nuralsadaqa">@nuralsadaqa</a> on Telegram.</p>
+</section>
+<section dir="ltr" lang="fr">
+<h2>Politique de confidentialité (français)</h2>
+<p><b>Mode invité :</b> Nur al-Sadaqa fonctionne entièrement sans compte — Coran, prière, adhkar et toutes les sections ; votre progression reste sur votre appareil et n'est pas envoyée à notre serveur. Un compte gratuit est facultatif et ne sert qu'à synchroniser votre progression entre vos appareils ; la progression d'invité est fusionnée, jamais effacée, lors de la connexion.</p>
+<p><b>Ce que nous ne faisons jamais :</b> aucune publicité, aucun traceur ni outil d'analyse tiers, aucune vente de données, aucun comptage de présence d'appareils (supprimé dans la 17.6 ; les chiffres publics sont des totaux agrégés de téléchargements et de comptes), aucun don ni paiement, et aucune autorisation micro/caméra/contacts — l'alerte de prière est une alarme locale sur votre téléphone.</p>
+<p><b>Si vous créez un compte facultatif,</b> nous conservons votre e-mail, votre nom facultatif, un hachage Argon2id de votre mot de passe et votre progression synchronisée (signets, adhkar, mémorisation, cartes, réglages et ville choisie avec des coordonnées approximatives au niveau de la ville uniquement). La progression reste aussi sur votre appareil.</p>
+<p><b>Localisation :</b> les horaires de prière et la Qibla sont calculés sur votre appareil. L'autorisation de localisation est facultative et approximative uniquement, demandée seulement si vous touchez « ma position actuelle » ; l'application choisit alors la ville connue la plus proche et utilise ses coordonnées arrondies à 2 décimales (~1 km). Les coordonnées GPS exactes ne sont jamais conservées sur votre appareil ni envoyées au serveur, et le serveur arrondit tout ce qu'une ancienne version enverrait. Connecté, seule cette ville approximative est synchronisée. Ouvrir une carte externe envoie à ce service le nom de votre ville ou ses coordonnées approximatives, selon sa propre politique.</p>
+<p><b>Données techniques de sécurité :</b> contre les tentatives de devinette de mot de passe, nous conservons des hachages SHA-256 à clé des adresses IP (« ip_hash », jamais l'IP brute dans la base de l'application) avec les jetons de session, les tentatives de connexion (nom d'utilisateur haché aussi) et le journal d'audit d'administration. La session web est un cookie sécurisé HttpOnly ; l'application Android conserve un jeton de connexion dans le stockage local de l'appareil, valable 30 jours et renouvelé à l'usage, révoqué à la déconnexion, à la suppression du compte ou à la réinitialisation du mot de passe. Aucun cookie de suivi ou de publicité.</p>
+<p><b>Hébergement :</b> STRATO en Allemagne : les données du compte sont donc stockées hors d'Algérie. Comme tout hébergeur, STRATO conserve des journaux d'accès au serveur web (adresse IP, type de navigateur, heure de la requête) hors de notre code et de notre contrôle direct ; leur durée de conservation relève de la politique de STRATO.</p>
+<p><b>Conservation :</b> compte et progression synchronisée jusqu'à la suppression de votre compte ; les jetons expirent (30 jours connexion, 24 heures vérification, 1 heure réinitialisation) et sont supprimés environ 7 jours après expiration ; les hachages de tentatives de connexion sont supprimés après 90 jours ; le journal d'audit après 365 jours ; la progression sur l'appareil jusqu'à la suppression de l'application ou de ses données.</p>
+<p><b>Suppression :</b> supprimez définitivement votre compte à tout moment dans l'application ou la version web, rubrique « Mon compte » (confirmation par mot de passe) ; e-mail, nom, progression synchronisée et jetons sont effacés du serveur. Voir la <a href="delete-account.html">page de suppression de compte</a>. Contact : <a href="https://t.me/nuralsadaqa">@nuralsadaqa</a> sur Telegram.</p>
+</section>
+<p class="meta"><a href="./">← العودة إلى نور الصدقة</a></p>
+</main></body></html>
